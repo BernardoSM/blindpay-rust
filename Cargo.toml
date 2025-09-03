@@ -1,0 +1,21 @@
+[package]
+name = "blindpay"
+version = "0.1.0"
+edition = "2021"
+authors = ["Bernardo Simonassi <bernardo@blindpay.com>"]
+rust-version = "1.63"
+description = "BlindPay is a stablecoin API for global payments."
+documentation = "https://blindpay.com/docs"
+homepage = "https://blindpay.com/"
+repository = "https://github.com/blindpay/blindpay-rust"
+license = "MIT OR APACHE-2.0"
+readme = "README.md"
+keywords = ["stablecoin", "payments", "api", "crypto", "blockchain"]
+categories = ["api-bindings", "cryptography::cryptocurrencies", "web-programming"]
+exclude = [
+    "target/",
+    ".git/",
+    ".gitignore",
+    "*.log"
+]
+
